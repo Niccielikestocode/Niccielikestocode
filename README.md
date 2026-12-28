@@ -14,17 +14,27 @@
 ## 🎓 Academic achievements & languages
 
 <div align="center">
-
-### 🌷 Watson-Marlow Scholarship Recipient
-
-<img src="https://img.shields.io/badge/Watson--Marlow-Scholarship%20Recipient-F85AFF?style=for-the-badge" alt="Watson-Marlow Scholarship Recipient">
-<img src="https://img.shields.io/badge/Academic-Honor%20Roll-FFB6D9?style=for-the-badge" alt="Academic Honor Roll">
-
-### 🌎 English · C1 Advanced
-
-<img src="https://img.shields.io/badge/English-C1%20Advanced-A66BD4?style=for-the-badge" alt="English C1 Advanced">
-<img src="https://img.shields.io/badge/Spanish-Native-FFB6D9?style=for-the-badge" alt="Spanish Native">
-
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <img src="assets/watson-marlow.webp" height="112" alt="Watson-Marlow logo">
+      </td>
+      <td align="center" width="50%">
+        <img src="assets/icesi.webp" width="260" alt="Universidad Icesi logo">
+      </td>
+    </tr>
+  </table>
+  <h1>🌷 Watson-Marlow Scholar</h1>
+  <h2>60% Tuition Scholarship</h2>
+  <p>Systems Engineering · Icesi University</p>
+  <img src="https://img.shields.io/badge/Academic%20Achievement-Honor%20Roll-FFB6D9?style=for-the-badge" alt="Academic Honor Roll">
+  <br><br>
+  <h1>🌎 C1 Advanced English</h1>
+  <h3>95.38 / 100 · University English Assessment</h3>
+  <p>
+    <img src="https://img.shields.io/badge/English-C1%20Advanced-A66BD4?style=for-the-badge" alt="English C1 Advanced">
+    <img src="https://img.shields.io/badge/Spanish-Native-FFB6D9?style=for-the-badge" alt="Spanish Native">
+  </p>
 </div>
 
 ## 👩🏻‍💻 About me
