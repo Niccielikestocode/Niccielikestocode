@@ -59,27 +59,30 @@
   </tr>
 </table>
 
-<h2 align="center">🎀 Projects & learning</h2>
+<h2 align="center">🎀 Featured projects</h2>
 
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center" valign="middle">
       <h3>🌷 <a href="https://github.com/Niccielikestocode/FinTrack">FinTrack</a></h3>
-      <p>Personal finance application built from scratch with C# and .NET, focused on domain modeling, encapsulation and separation of concerns.</p>
+      <p>Personal finance prototype built with C# and .NET. Features a transaction service, read-only history and balance calculations.</p>
       <img src="https://img.shields.io/badge/C%23-FFB6D9?style=flat-square&logo=dotnet&logoColor=5C2D91" alt="C#">
       <img src="https://img.shields.io/badge/.NET-F85AFF?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
-      <img src="https://img.shields.io/badge/In%20development-EED9FF?style=flat-square" alt="In development">
+      <img src="https://img.shields.io/badge/Working%20prototype-EED9FF?style=flat-square" alt="Working prototype">
+      <p><a href="https://github.com/Niccielikestocode/FinTrack/blob/main/docs/architecture-decisions.md">Architecture decisions</a> · <a href="https://github.com/Niccielikestocode/FinTrack/blob/main/docs/learning-log.md">Learning log</a></p>
     </td>
     <td width="50%" align="center" valign="middle">
-      <h3>🌱 Currently exploring</h3>
-        <p align="center"><b>Backend:</b> REST APIs, .NET and persistence</p>
-        <p align="center"><b>CS:</b> data structures and algorithms</p>
-        <p align="center"><b>Engineering:</b> architecture, design and testing</p>
-        <p align="center"><b>AI & cybersecurity:</b> intelligent and secure systems</p>
-
+      <h3>⚔️ <a href="https://github.com/Niccielikestocode/MzM">Mazmorra Matemática</a></h3>
+      <p>A pixel-art math dungeon project with interactive learning challenges, procedural sprite assets and a TypeScript codebase.</p>
+      <img src="https://img.shields.io/badge/TypeScript-EED9FF?style=flat-square&logo=typescript&logoColor=6446A1" alt="TypeScript">
+      <img src="https://img.shields.io/badge/Vite-FFB6D9?style=flat-square&logo=vite&logoColor=8B315E" alt="Vite">
+      <img src="https://img.shields.io/badge/Vitest-EED9FF?style=flat-square&logo=vitest&logoColor=6446A1" alt="Vitest">
+      <p><a href="https://github.com/Niccielikestocode/MzM">Explore the repository</a></p>
     </td>
   </tr>
 </table>
+
+<p align="center"><b>Currently learning</b> · Backend engineering · REST APIs · Data structures · Software design · Testing</p>
 
 <h2 align="center">💌 Get in touch</h2>
 
