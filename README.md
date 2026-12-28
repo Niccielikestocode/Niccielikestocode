@@ -22,7 +22,7 @@
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img src="assets/watson-marlow.webp" width="85" alt="Watson-Marlow logo">
+      <img src="assets/watson-marlow-round.svg" width="85" alt="Watson-Marlow logo">
       <img src="assets/icesi.webp" width="170" alt="Universidad Icesi logo">
       <h2>🌷 Watson-Marlow Scholar</h2>
       <b>Tuition Scholarship</b>
