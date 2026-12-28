@@ -11,17 +11,32 @@
   <a href="https://github.com/Niccielikestocode?tab=repositories"><img src="https://img.shields.io/badge/Projects-EED9FF?style=for-the-badge&logo=github&logoColor=5C2D91" alt="Projects"></a>
 </p>
 
+## 🎓 Academic achievements & languages
+
+<div align="center">
+
+### 🌷 Watson-Marlow Scholarship Recipient
+
+<img src="https://img.shields.io/badge/Watson--Marlow-Scholarship%20Recipient-F85AFF?style=for-the-badge" alt="Watson-Marlow Scholarship Recipient">
+<img src="https://img.shields.io/badge/Academic-Honor%20Roll-FFB6D9?style=for-the-badge" alt="Academic Honor Roll">
+
+### 🌎 English · C1 Advanced
+
+<img src="https://img.shields.io/badge/English-C1%20Advanced-A66BD4?style=for-the-badge" alt="English C1 Advanced">
+<img src="https://img.shields.io/badge/Spanish-Native-FFB6D9?style=for-the-badge" alt="Spanish Native">
+
+</div>
+
 ## 👩🏻‍💻 About me
 
 I'm a **Systems Engineering student at [Icesi University](https://www.icesi.edu.co/)** in Colombia, currently building a strong foundation in software engineering, algorithms and backend development.
 
 I've been exploring programming since childhood, and I enjoy understanding how systems work, solving challenging problems and turning ideas into maintainable software.
 
-- 🎓 Watson-Marlow scholarship recipient and academic honor roll student.
 - 💻 Currently deepening my knowledge of C# and the .NET ecosystem.
 - 🧩 Interested in software architecture, backend systems and data structures.
 - 🧠 Exploring artificial intelligence and cybersecurity.
-- 🌎 Based in Colombia; Spanish and English (C1).
+- 🌎 Based in Colombia.
 - 🎹 Outside of code, I love playing piano and guitar.
 
 ## 🛠️ Technologies & tools
