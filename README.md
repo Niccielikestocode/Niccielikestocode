@@ -11,17 +11,17 @@
   <a href="https://github.com/Niccielikestocode?tab=repositories"><img src="https://img.shields.io/badge/Projects-EED9FF?style=for-the-badge&logo=github&logoColor=5C2D91" alt="Projects"></a>
 </p>
 
-## 👩🏻‍💻 About me
+<h2 align="center">👩🏻‍💻 About me</h2>
 
-I'm a **Systems Engineering student at [Icesi University](https://www.icesi.edu.co/)** in Colombia. I've been programming since childhood, and I love solving challenging problems, understanding how systems work and building maintainable software.
+<p align="center">I'm a <b>Systems Engineering student at <a href="https://www.icesi.edu.co/">Icesi University</a></b> in Colombia. I've been programming since childhood, and I love solving challenging problems, understanding how systems work and building maintainable software.</p>
 
-💻 C# & .NET · 🧩 Software architecture · 🧠 AI & cybersecurity · 🎹 Piano & guitar
+<p align="center">💻 C# &amp; .NET · 🧩 Software architecture · 🧠 AI &amp; cybersecurity · 🎹 Piano &amp; guitar</p>
 
-## 🎓 Academic achievements & languages
+<h2 align="center">🎓 Academic achievements & languages</h2>
 
-<table width="100%">
+<table align="center" width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="middle">
       <img src="assets/watson-marlow.webp" width="85" alt="Watson-Marlow logo">
       <img src="assets/icesi.webp" width="170" alt="Universidad Icesi logo">
       <h2>🌷 Watson-Marlow Scholar</h2>
@@ -29,7 +29,7 @@ I'm a **Systems Engineering student at [Icesi University](https://www.icesi.edu.
       <p>Systems Engineering · Icesi University</p>
       <img src="https://img.shields.io/badge/Academic%20Achievement-Honor%20Roll-FFB6D9?style=for-the-badge" alt="Academic Honor Roll">
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="middle">
       <h2>🌎 C1 Advanced English</h2>
       <img src="https://img.shields.io/badge/Spanish-Native-FFB6D9?style=for-the-badge" alt="Spanish Native">
       <h3>🇩🇪 German · B1 → C1</h3>
@@ -39,9 +39,9 @@ I'm a **Systems Engineering student at [Icesi University](https://www.icesi.edu.
   </tr>
 </table>
 
-## 🛠️ Technologies & tools
+<h2 align="center">🛠️ Technologies & tools</h2>
 
-<table width="100%">
+<table align="center" width="100%">
   <tr>
     <td align="center" width="33%">
       <b>Languages</b><br><br>
@@ -58,30 +58,29 @@ I'm a **Systems Engineering student at [Icesi University](https://www.icesi.edu.
   </tr>
 </table>
 
-## 🎀 Projects & learning
+<h2 align="center">🎀 Projects & learning</h2>
 
-<table width="100%">
+<table align="center" width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="middle">
       <h3>🌷 <a href="https://github.com/Niccielikestocode/FinTrack">FinTrack</a></h3>
       <p>Personal finance application built from scratch with C# and .NET, focused on domain modeling, encapsulation and separation of concerns.</p>
       <img src="https://img.shields.io/badge/C%23-FFB6D9?style=flat-square&logo=dotnet&logoColor=5C2D91" alt="C#">
       <img src="https://img.shields.io/badge/.NET-F85AFF?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
       <img src="https://img.shields.io/badge/In%20development-EED9FF?style=flat-square" alt="In development">
     </td>
-    <td width="50%" valign="top">
+    <td width="50%" align="center" valign="middle">
       <h3>🌱 Currently exploring</h3>
-      <ul>
-        <li><b>Backend:</b> REST APIs, .NET and persistence</li>
-        <li><b>CS:</b> data structures and algorithms</li>
-        <li><b>Engineering:</b> architecture, design and testing</li>
-        <li><b>AI & cybersecurity:</b> intelligent and secure systems</li>
-      </ul>
+        <p align="center"><b>Backend:</b> REST APIs, .NET and persistence</p>
+        <p align="center"><b>CS:</b> data structures and algorithms</p>
+        <p align="center"><b>Engineering:</b> architecture, design and testing</p>
+        <p align="center"><b>AI & cybersecurity:</b> intelligent and secure systems</p>
+
     </td>
   </tr>
 </table>
 
-## 💌 Get in touch
+<h2 align="center">💌 Get in touch</h2>
 
 <p align="center">Always happy to learn, collaborate and connect with people who love technology.</p>
 <p align="center">
