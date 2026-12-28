@@ -102,6 +102,7 @@ I'm always interested in learning, collaborating and connecting with people who 
 [Send me an email](mailto:nusecheobando@gmail.com)
 
 <div align="center">
+  <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="60" alt="Cute animated star">
   <br>
   <i>Turning curiosity into code, one project at a time. 🌷</i>
   <br><br>
