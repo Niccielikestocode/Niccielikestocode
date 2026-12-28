@@ -11,6 +11,18 @@
   <a href="https://github.com/Niccielikestocode?tab=repositories"><img src="https://img.shields.io/badge/Projects-EED9FF?style=for-the-badge&logo=github&logoColor=5C2D91" alt="Projects"></a>
 </p>
 
+## 👩🏻‍💻 About me
+
+I'm a **Systems Engineering student at [Icesi University](https://www.icesi.edu.co/)** in Colombia, currently building a strong foundation in software engineering, algorithms and backend development.
+
+I've been exploring programming since childhood, and I enjoy understanding how systems work, solving challenging problems and turning ideas into maintainable software.
+
+- 💻 Currently deepening my knowledge of C# and the .NET ecosystem.
+- 🧩 Interested in software architecture, backend systems and data structures.
+- 🧠 Exploring artificial intelligence and cybersecurity.
+- 🌎 Based in Colombia.
+- 🎹 Outside of code, I love playing piano and guitar.
+
 ## 🎓 Academic achievements & languages
 
 <div align="center">
@@ -40,18 +52,6 @@
   <img src="assets/german-goal.gif" width="492" alt="Animated pixel runner on the journey from B1 German to the C1 goal">
   <p><i>One little step at a time! 🌷</i></p>
 </div>
-
-## 👩🏻‍💻 About me
-
-I'm a **Systems Engineering student at [Icesi University](https://www.icesi.edu.co/)** in Colombia, currently building a strong foundation in software engineering, algorithms and backend development.
-
-I've been exploring programming since childhood, and I enjoy understanding how systems work, solving challenging problems and turning ideas into maintainable software.
-
-- 💻 Currently deepening my knowledge of C# and the .NET ecosystem.
-- 🧩 Interested in software architecture, backend systems and data structures.
-- 🧠 Exploring artificial intelligence and cybersecurity.
-- 🌎 Based in Colombia.
-- 🎹 Outside of code, I love playing piano and guitar.
 
 ## 🛠️ Technologies & tools
 
