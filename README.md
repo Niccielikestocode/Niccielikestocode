@@ -35,6 +35,11 @@
     <img src="https://img.shields.io/badge/English-C1%20Advanced-A66BD4?style=for-the-badge" alt="English C1 Advanced">
     <img src="https://img.shields.io/badge/Spanish-Native-FFB6D9?style=for-the-badge" alt="Spanish Native">
   </p>
+  <br>
+  <h2>🇩🇪 German · B1 Intermediate → C1 Advanced</h2>
+  <p><b>Current level: B1</b> &nbsp; · &nbsp; <b>Goal: C1</b></p>
+  <img src="assets/german-goal.gif" width="492" alt="Animated pixel runner on the journey from B1 German to the C1 goal">
+  <p><i>One little step at a time! 🌷</i></p>
 </div>
 
 ## 👩🏻‍💻 About me
