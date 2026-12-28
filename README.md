@@ -99,7 +99,11 @@ A personal finance application built from scratch with C# and .NET, focused on d
 
 I'm always interested in learning, collaborating and connecting with people who love technology.
 
-[Send me an email](mailto:nusecheobando@gmail.com)
+<p align="center">
+  <a href="mailto:nusecheobando@gmail.com">
+    <img src="https://img.shields.io/badge/Send%20me%20an%20email-FFB6D9?style=for-the-badge&logo=gmail&logoColor=8B315E" width="240" alt="Send me an email">
+  </a>
+</p>
 
 <div align="center">
   <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="60" alt="Cute animated star">
