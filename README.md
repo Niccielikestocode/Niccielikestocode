@@ -31,10 +31,10 @@
     </td>
     <td width="50%" align="center" valign="middle">
       <h2>🌎 C1 Advanced English</h2>
-      <img src="assets/english-goal.gif" width="290" alt="Pixel girl jumping and celebrating the achieved C1 English level"><br>
+      <img src="assets/english-c1-rounded.gif" width="290" alt="Pixel girl jumping and celebrating the achieved C1 English level"><br>
       <img src="https://img.shields.io/badge/Spanish-Native-FFB6D9?style=for-the-badge" alt="Spanish Native">
       <h3>🇩🇪 German · B1 → C1</h3>
-      <img src="assets/german-goal.gif" width="290" alt="Animated pixel runner: current level B1, goal C1">
+      <img src="assets/german-b1-c1-rounded.gif" width="290" alt="Animated pixel runner: current level B1, goal C1">
       <p><i>B1 intermediate · C1 goal 🌷</i></p>
     </td>
   </tr>
