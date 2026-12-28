@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="112" viewBox="0 0 290 56" role="img" aria-labelledby="title">
+  <title id="title">ES · Spanish · Native</title>
+  <g shape-rendering="crispEdges">
+    <path fill="#712d50" d="M10 0h270v3h6v5h4v37h-4v6h-6v4H10v-4H4v-6H0V8h4V3h6z"/>
+    <path fill="#dd7296" d="M11 2h268v3h5v5h4v33h-4v6h-5v3H11v-3H6v-6H2V10h4V5h5z"/>
+    <path fill="#fff0df" d="M11 2h268v3h5v5h4v30h-4v5h-5v3H11v-3H6v-5H2V10h4V5h5z"/>
+    <path fill="#ffd1da" d="M10 6h270v4h4v30h-4v4H10v-4H6V10h4z"/>
+    <path fill="#ffe5e7" d="M10 6h270v4h4v23h-4v4H10v-4H6V10h4z"/>
+    <path fill="#8c345e" d="M18 10h28v3h4v25h-4v3H18v-3h-4V13h4z"/>
+    <path fill="#aa4471" d="M18 10h28v3h4v20h-4v3H18v-3h-4V13h4z"/>
+    <path fill="#ed95ac" d="M162 12h75v3h3v21h-3v3h-75v-3h-3V15h3z"/>
+    <path fill="#ffb5ca" d="M162 11h75v3h3v18h-3v3h-75v-3h-3V14h3z"/>
+    <g transform="translate(249 16) scale(2)">
+      <path fill="#8a344f" d="M1 1h1V0h3v1h1v1h1V1h1V0h3v1h1v1h1v4h-1v1h-1v1h-1v1H9v1H8v1H7v1H6v-1H5v-1H4V9H3V8H2V7H1V6H0V2h1z"/>
+      <path fill="#f46793" d="M2 1h3v1h1v1h1V2h1V1h3v1h1v4h-1v1h-1v1H9v1H8v1H7v1H6v-1H5V9H4V8H3V7H2V6H1V2h1z"/>
+      <path fill="#ffa6b3" d="M2 1h3v1h1v1h1V2h1V1h3v1h1v2h-2v1H3V4H1V2h1z"/>
+      <path fill="#fff6db" d="M2 2h2v1H3v1H2z"/>
+    </g>
+    <path fill="#ce6a3e" d="M245 8h2v3h3v2h-3v3h-2v-3h-3v-2h3zm31 23h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/>
+    <path fill="#ffcf55" d="M245 11h2v2h-2zm31 22h2v2h-2z"/>
+  </g>
+  <g font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" text-anchor="middle">
+    <text x="32" y="31" font-size="16" fill="#fff9ef">ES</text>
+    <text x="104" y="33" font-size="22" fill="#592240">Spanish</text>
+    <text x="200" y="30" font-size="14" letter-spacing="1" fill="#712449">NATIVE</text>
+  </g>
+</svg>
