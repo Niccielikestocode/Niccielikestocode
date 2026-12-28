@@ -1,4 +1,4 @@
-<h1 align="center">Holaa, soy Nicolle Useche 💌🌷<br>Hi, I'm Nicolle!</h1>
+<h1 align="center">Holaa, soy Nicolle Useche 💌🌷<br>Hi, I'm Nicolle! <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px" alt="Rolling chick"></h1>
 
 <h3 align="center">Systems Engineering Student @ Icesi University<br>Exploring backend engineering, AI &amp; cybersecurity</h3>
 
