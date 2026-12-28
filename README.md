@@ -13,102 +13,86 @@
 
 ## 👩🏻‍💻 About me
 
-I'm a **Systems Engineering student at [Icesi University](https://www.icesi.edu.co/)** in Colombia, currently building a strong foundation in software engineering, algorithms and backend development.
+I'm a **Systems Engineering student at [Icesi University](https://www.icesi.edu.co/)** in Colombia. I've been programming since childhood, and I love solving challenging problems, understanding how systems work and building maintainable software.
 
-I've been exploring programming since childhood, and I enjoy understanding how systems work, solving challenging problems and turning ideas into maintainable software.
-
-- 💻 Currently deepening my knowledge of C# and the .NET ecosystem.
-- 🧩 Interested in software architecture, backend systems and data structures.
-- 🧠 Exploring artificial intelligence and cybersecurity.
-- 🌎 Based in Colombia.
-- 🎹 Outside of code, I love playing piano and guitar.
+💻 C# & .NET · 🧩 Software architecture · 🧠 AI & cybersecurity · 🎹 Piano & guitar
 
 ## 🎓 Academic achievements & languages
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="assets/watson-marlow.webp" height="112" alt="Watson-Marlow logo">
-      </td>
-      <td align="center" width="50%">
-        <img src="assets/icesi.webp" width="260" alt="Universidad Icesi logo">
-      </td>
-    </tr>
-  </table>
-  <h1>🌷 Watson-Marlow Scholar</h1>
-  <h2>Tuition Scholarship</h2>
-  <p>Systems Engineering · Icesi University</p>
-  <img src="https://img.shields.io/badge/Academic%20Achievement-Honor%20Roll-FFB6D9?style=for-the-badge" alt="Academic Honor Roll">
-  <br><br>
-  <h1>🌎 C1 Advanced English</h1>
-  <p>
-    <img src="https://img.shields.io/badge/English-C1%20Advanced-A66BD4?style=for-the-badge" alt="English C1 Advanced">
-    <img src="https://img.shields.io/badge/Spanish-Native-FFB6D9?style=for-the-badge" alt="Spanish Native">
-  </p>
-  <br>
-  <h2>🇩🇪 German · B1 Intermediate → C1 Advanced</h2>
-  <p><b>Current level: B1</b> &nbsp; · &nbsp; <b>Goal: C1</b></p>
-  <img src="assets/german-goal.gif" width="492" alt="Animated pixel runner on the journey from B1 German to the C1 goal">
-  <p><i>One little step at a time! 🌷</i></p>
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/watson-marlow.webp" width="85" alt="Watson-Marlow logo">
+      <img src="assets/icesi.webp" width="170" alt="Universidad Icesi logo">
+      <h2>🌷 Watson-Marlow Scholar</h2>
+      <b>Tuition Scholarship</b>
+      <p>Systems Engineering · Icesi University</p>
+      <img src="https://img.shields.io/badge/Academic%20Achievement-Honor%20Roll-FFB6D9?style=for-the-badge" alt="Academic Honor Roll">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h2>🌎 C1 Advanced English</h2>
+      <img src="https://img.shields.io/badge/Spanish-Native-FFB6D9?style=for-the-badge" alt="Spanish Native">
+      <h3>🇩🇪 German · B1 → C1</h3>
+      <img src="assets/german-goal.gif" width="290" alt="Animated pixel runner: current level B1, goal C1">
+      <p><i>B1 intermediate · C1 goal 🌷</i></p>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Technologies & tools
 
-### Programming languages
+<table width="100%">
+  <tr>
+    <td align="center" width="33%">
+      <b>Languages</b><br><br>
+      <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,js,php&theme=light&perline=3" alt="C, C++, C#, Python, JavaScript, PHP">
+    </td>
+    <td align="center" width="33%">
+      <b>Frameworks & web</b><br><br>
+      <img src="https://skillicons.dev/icons?i=dotnet,react,html,css&theme=light&perline=3" alt=".NET, React, HTML, CSS">
+    </td>
+    <td align="center" width="33%">
+      <b>Tools & infrastructure</b><br><br>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,cloudflare&theme=light&perline=3" alt="Git, GitHub, VS Code, MySQL, Cloudflare">
+    </td>
+  </tr>
+</table>
 
-<p><img src="https://skillicons.dev/icons?i=c,cpp,cs,python,js,php&theme=light" alt="C, C++, C#, Python, JavaScript, PHP"></p>
+## 🎀 Projects & learning
 
-### Frameworks & web development
-
-<p><img src="https://skillicons.dev/icons?i=dotnet,react,html,css&theme=light" alt=".NET, React, HTML, CSS"></p>
-
-### Developer tools & infrastructure
-
-<p><img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,cloudflare&theme=light" alt="Git, GitHub, VS Code, MySQL, Cloudflare"></p>
-
-## 🎀 Featured project
-
-### [🌷 FinTrack](https://github.com/Niccielikestocode/FinTrack)
-
-A personal finance application built from scratch with C# and .NET, focused on domain modeling, encapsulation and separation of concerns.
-
-<p>
-  <img src="https://img.shields.io/badge/C%23-FFB6D9?style=flat-square&logo=dotnet&logoColor=5C2D91" alt="C#">
-  <img src="https://img.shields.io/badge/.NET-F85AFF?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
-  <img src="https://img.shields.io/badge/In%20development-EED9FF?style=flat-square" alt="In development">
-</p>
-
-## 🌱 Currently exploring
-
-| Area | Learning focus |
-| --- | --- |
-| Backend development | C#, .NET, REST APIs and persistence |
-| Computer science | Data structures, algorithms and problem solving |
-| Software engineering | Architecture, design principles and testing |
-| AI & cybersecurity | Intelligent systems and secure software development |
-
-## 📊 GitHub activity
-
-<p align="center">
-  <a href="https://github.com/Niccielikestocode?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-FFB6D9?style=for-the-badge&logo=github&logoColor=8B315E" alt="Explore repositories"></a>
-  <a href="https://github.com/Niccielikestocode"><img src="https://img.shields.io/badge/View%20contributions-EED9FF?style=for-the-badge&logo=github&logoColor=5C2D91" alt="View contributions"></a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌷 <a href="https://github.com/Niccielikestocode/FinTrack">FinTrack</a></h3>
+      <p>Personal finance application built from scratch with C# and .NET, focused on domain modeling, encapsulation and separation of concerns.</p>
+      <img src="https://img.shields.io/badge/C%23-FFB6D9?style=flat-square&logo=dotnet&logoColor=5C2D91" alt="C#">
+      <img src="https://img.shields.io/badge/.NET-F85AFF?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
+      <img src="https://img.shields.io/badge/In%20development-EED9FF?style=flat-square" alt="In development">
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌱 Currently exploring</h3>
+      <ul>
+        <li><b>Backend:</b> REST APIs, .NET and persistence</li>
+        <li><b>CS:</b> data structures and algorithms</li>
+        <li><b>Engineering:</b> architecture, design and testing</li>
+        <li><b>AI & cybersecurity:</b> intelligent and secure systems</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ## 💌 Get in touch
 
-I'm always interested in learning, collaborating and connecting with people who love technology.
-
+<p align="center">Always happy to learn, collaborate and connect with people who love technology.</p>
 <p align="center">
-  <a href="mailto:nusecheobando@gmail.com">
-    <img src="https://img.shields.io/badge/Send%20me%20an%20email-FFB6D9?style=for-the-badge&logo=gmail&logoColor=8B315E" width="240" alt="Send me an email">
-  </a>
+  <a href="mailto:nusecheobando@gmail.com"><img src="https://img.shields.io/badge/Send%20me%20an%20email-FFB6D9?style=for-the-badge&logo=gmail&logoColor=8B315E" width="240" alt="Send me an email"></a>
+  <a href="https://github.com/Niccielikestocode?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-EED9FF?style=for-the-badge&logo=github&logoColor=5C2D91" alt="Explore repositories"></a>
 </p>
 
 <div align="center">
   <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="60" alt="Cute animated star">
   <br>
   <i>Turning curiosity into code, one project at a time. 🌷</i>
-  <br><br>
+  <br>
   Thanks for stopping by! 💗
 </div>
