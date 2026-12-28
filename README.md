@@ -25,12 +25,11 @@
     </tr>
   </table>
   <h1>🌷 Watson-Marlow Scholar</h1>
-  <h2>60% Tuition Scholarship</h2>
+  <h2>Tuition Scholarship</h2>
   <p>Systems Engineering · Icesi University</p>
   <img src="https://img.shields.io/badge/Academic%20Achievement-Honor%20Roll-FFB6D9?style=for-the-badge" alt="Academic Honor Roll">
   <br><br>
   <h1>🌎 C1 Advanced English</h1>
-  <h3>95.38 / 100 · University English Assessment</h3>
   <p>
     <img src="https://img.shields.io/badge/English-C1%20Advanced-A66BD4?style=for-the-badge" alt="English C1 Advanced">
     <img src="https://img.shields.io/badge/Spanish-Native-FFB6D9?style=for-the-badge" alt="Spanish Native">
