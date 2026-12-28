@@ -1,105 +1,80 @@
- <h1 align="center">
-  Holaa, soy Nicolle Useche 💌🌷
-  <br>
-  Hii, I'm Nicolle Useche!
-  <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px" alt="Cute gif">
-</h1>
+<h1 align="center">Holaa, soy Nicolle Useche 💌🌷<br>Hi, I'm Nicolle!</h1>
 
-<h3 align="center">
-  Software Engineering Student @ Icesi University 🎓
-  <br>
-  Aspiring AI & Cybersecurity Engineer 💻
-</h3>
+<h3 align="center">Systems Engineering Student @ Icesi University<br>Exploring backend engineering, AI &amp; cybersecurity</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1000&color=F85AFF&center=true&vCenter=true&width=500&lines=Turning+ideas+into+code+%F0%9F%8C%B7;Exploring+AI+%26+Cybersecurity;Always+learning%2C+always+building" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&pause=1000&color=F85AFF&center=true&vCenter=true&width=500&lines=Turning+ideas+into+code;Building+with+C%23+and+.NET;Always+learning%2C+always+building" alt="Turning ideas into code · Building with C# and .NET">
 </p>
 
 <p align="center">
-  <a href="mailto:nusecheobando@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
+  <a href="mailto:nusecheobando@gmail.com"><img src="https://img.shields.io/badge/Email-FFB6D9?style=for-the-badge&logo=gmail&logoColor=8B315E" alt="Email"></a>
+  <a href="https://github.com/Niccielikestocode?tab=repositories"><img src="https://img.shields.io/badge/Projects-EED9FF?style=for-the-badge&logo=github&logoColor=5C2D91" alt="Projects"></a>
 </p>
+
+## 👩🏻‍💻 About me
+
+I'm a **Systems Engineering student at [Icesi University](https://www.icesi.edu.co/)** in Colombia, currently building a strong foundation in software engineering, algorithms and backend development.
+
+I've been exploring programming since childhood, and I enjoy understanding how systems work, solving challenging problems and turning ideas into maintainable software.
+
+- 🎓 Watson-Marlow scholarship recipient and academic honor roll student.
+- 💻 Currently deepening my knowledge of C# and the .NET ecosystem.
+- 🧩 Interested in software architecture, backend systems and data structures.
+- 🧠 Exploring artificial intelligence and cybersecurity.
+- 🌎 Based in Colombia; Spanish and English (C1).
+- 🎹 Outside of code, I love playing piano and guitar.
+
+## 🛠️ Technologies & tools
+
+### Programming languages
+
+<p><img src="https://skillicons.dev/icons?i=c,cpp,cs,python,js,php&theme=light" alt="C, C++, C#, Python, JavaScript, PHP"></p>
+
+### Frameworks & web development
+
+<p><img src="https://skillicons.dev/icons?i=dotnet,react,html,css&theme=light" alt=".NET, React, HTML, CSS"></p>
+
+### Developer tools & infrastructure
+
+<p><img src="https://skillicons.dev/icons?i=git,github,vscode,mysql,cloudflare&theme=light" alt="Git, GitHub, VS Code, MySQL, Cloudflare"></p>
+
+## 🎀 Featured project
+
+### [🌷 FinTrack](https://github.com/Niccielikestocode/FinTrack)
+
+A personal finance application built from scratch with C# and .NET, focused on domain modeling, encapsulation and separation of concerns.
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-FFB6D9?style=flat-square&logo=dotnet&logoColor=5C2D91" alt="C#">
+  <img src="https://img.shields.io/badge/.NET-F85AFF?style=flat-square&logo=dotnet&logoColor=white" alt=".NET">
+  <img src="https://img.shields.io/badge/In%20development-EED9FF?style=flat-square" alt="In development">
+</p>
+
+## 🌱 Currently exploring
+
+| Area | Learning focus |
+| --- | --- |
+| Backend development | C#, .NET, REST APIs and persistence |
+| Computer science | Data structures, algorithms and problem solving |
+| Software engineering | Architecture, design principles and testing |
+| AI & cybersecurity | Intelligent systems and secure software development |
+
+## 📊 GitHub activity
+
+<p align="center">
+  <a href="https://github.com/Niccielikestocode?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-FFB6D9?style=for-the-badge&logo=github&logoColor=8B315E" alt="Explore repositories"></a>
+  <a href="https://github.com/Niccielikestocode"><img src="https://img.shields.io/badge/View%20contributions-EED9FF?style=for-the-badge&logo=github&logoColor=5C2D91" alt="View contributions"></a>
+</p>
+
+## 💌 Get in touch
+
+I'm always interested in learning, collaborating and connecting with people who love technology.
+
+[Send me an email](mailto:nusecheobando@gmail.com)
 
 <div align="center">
-  <img align="right" width="220" src="https://pa1.narvii.com/6580/8098c6e9207376889eeb0532d9f5a0723c4d73f5_hq.gif" alt="Anime gif">
-</div>
-
-## 👩🏻‍💻 About Me
-
-Hi! I'm Nicolle, a first-year **Software Engineering student at [Icesi University](https://www.icesi.edu.co/)** in Colombia.
-
-I've been exploring programming since childhood, and I love learning how technology works, solving problems, and turning ideas into code.
-
-I'm particularly interested in **Artificial Intelligence, Machine Learning, Cybersecurity, and software development**. I'm constantly expanding my technical skills and looking for opportunities to build projects that challenge me and help me grow as an engineer.
-
-Outside the world of code, I enjoy playing the piano and guitar. 🎹🎸
-
-- 🎓 Software Engineering student at Icesi University
-- 💻 Programming since childhood
-- 🧠 Interested in Artificial Intelligence and Machine Learning
-- 🔐 Exploring Cybersecurity and secure software development
-- 🌱 Always learning new technologies and building my skills
-- 🎹 Piano and guitar enthusiast
-- 📍 Colombia 🇨🇴
-
-## 🛠️ Technologies & Tools
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,js,php&theme=light" alt="Programming languages">
-</p>
-
-### 🌐 Web Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,php&theme=light" alt="Web development technologies">
-</p>
-
-### ⚙️ Tools & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,mysql&theme=light" alt="Tools and databases">
-</p>
-
-## 🌱 Currently Exploring
-
-<p>
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-F85AFF?style=flat-square" alt="Artificial Intelligence">
-  <img src="https://img.shields.io/badge/Machine%20Learning-E94560?style=flat-square" alt="Machine Learning">
-  <img src="https://img.shields.io/badge/Cybersecurity-1F1D36?style=flat-square" alt="Cybersecurity">
-  <img src="https://img.shields.io/badge/Software%20Engineering-FFB6D9?style=flat-square" alt="Software Engineering">
-</p>
-
-I'm especially excited about exploring how intelligent systems can solve real-world problems and how software can be designed to be both useful and secure.
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Niccielikestocode&show_icons=true&include_all_commits=true&theme=midnight-purple&border_color=E94560" alt="GitHub Stats">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niccielikestocode&layout=compact&langs_count=8&theme=midnight-purple&border_color=E94560" alt="Most Used Languages">
-  </a>
-</div>
-
-## 💌 Get in Touch
-
-<p align="left">
-  <a href="mailto:nusecheobando@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Let's%20connect-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me">
-  </a>
-</p>
-
-I'm always interested in learning, creating, and connecting with people who love technology.
-
-<div align="center">
-  <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="60" alt="Cute gif">
   <br>
-  <i>"Turning curiosity into code, one project at a time." 🌷</i>
+  <i>Turning curiosity into code, one project at a time. 🌷</i>
   <br><br>
   Thanks for stopping by! 💗
 </div>
