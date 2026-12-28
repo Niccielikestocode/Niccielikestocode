@@ -64,6 +64,7 @@
 <table align="center" width="100%">
   <tr>
     <td width="33%" align="center" valign="middle">
+      <a href="https://github.com/Niccielikestocode/FinTrack"><img src="https://raw.githubusercontent.com/Niccielikestocode/FinTrack/main/assets/branding/cover.webp" width="248" alt="FinTrack — cover artwork"></a>
       <h3>🌷 <a href="https://github.com/Niccielikestocode/FinTrack">FinTrack</a></h3>
       <p>Personal finance prototype built with C# and .NET. Features a transaction service, read-only history and balance calculations.</p>
       <img src="https://img.shields.io/badge/C%23-FFB6D9?style=flat-square&logo=dotnet&logoColor=5C2D91" alt="C#">
@@ -72,6 +73,7 @@
       <p><a href="https://github.com/Niccielikestocode/FinTrack/blob/main/docs/architecture-decisions.md">Architecture decisions</a> · <a href="https://github.com/Niccielikestocode/FinTrack/blob/main/docs/learning-log.md">Learning log</a></p>
     </td>
     <td width="33%" align="center" valign="middle">
+      <a href="https://github.com/Niccielikestocode/MzM"><img src="https://raw.githubusercontent.com/Niccielikestocode/MzM/master/assets/branding/cover.webp" width="248" alt="Mazmorra Matemática — cover artwork"></a>
       <h3>⚔️ <a href="https://github.com/Niccielikestocode/MzM">Mazmorra Matemática</a></h3>
       <p>A pixel-art math dungeon project with interactive learning challenges, procedural sprite assets and a TypeScript codebase.</p>
       <img src="https://img.shields.io/badge/TypeScript-EED9FF?style=flat-square&logo=typescript&logoColor=6446A1" alt="TypeScript">
@@ -80,6 +82,7 @@
       <p><a href="https://github.com/Niccielikestocode/MzM">Explore the repository</a></p>
     </td>
     <td width="33%" align="center" valign="middle">
+      <a href="https://github.com/Niccielikestocode/VIDEO-LINGUA-KIDS"><img src="https://raw.githubusercontent.com/Niccielikestocode/VIDEO-LINGUA-KIDS/main/assets/branding/cover.webp" width="248" alt="VideoLingua Kids — cover artwork"></a>
       <h3>🎬 <a href="https://github.com/Niccielikestocode/VIDEO-LINGUA-KIDS">VideoLingua Kids</a></h3>
       <p>English-learning web prototype with video lessons, comprehension quizzes, writing feedback and speech practice.</p>
       <img src="https://img.shields.io/badge/React-FFB6D9?style=flat-square&logo=react&logoColor=8B315E" alt="React">
