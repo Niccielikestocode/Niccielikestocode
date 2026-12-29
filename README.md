@@ -94,6 +94,14 @@
 
 <p align="center"><b>Currently learning</b> · Backend engineering · REST APIs · Data structures · Software design · Testing</p>
 
+<h2 align="center">🌸 GitHub contributions</h2>
+
+<p align="center">
+  <a href="https://github.com/Niccielikestocode#js-contribution-activity-description">
+    <img src="https://ghchart.rshah.org/b83280/Niccielikestocode" width="800" alt="Nicolle’s GitHub contributions over the past year. Open the interactive calendar for daily counts.">
+  </a>
+</p>
+
 <h2 align="center">💌 Get in touch</h2>
 
 <p align="center">Always happy to learn, collaborate and connect with people who love technology.</p>
